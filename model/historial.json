@@ -1,0 +1,26 @@
+[
+  {
+    "pedido": "1368757",
+    "nombre": "Ciro Cabral",
+    "turno": "SIN TURNO",
+    "producto": "Webcam HD",
+    "tiempo_segundos": 2361,
+    "tiempo_formateado": "39:21",
+    "inicio": "03/06/2026 13:22:45",
+    "fin": "03/06/2026 14:02:06",
+    "estado": "Despachado",
+    "demora": "LATE"
+  },
+  {
+    "pedido": "4854717",
+    "nombre": "Milagros Anahi",
+    "turno": "14:30",
+    "producto": "Microondas",
+    "tiempo_segundos": 2324,
+    "tiempo_formateado": "38:44",
+    "inicio": "03/06/2026 13:23:25",
+    "fin": "03/06/2026 14:02:09",
+    "estado": "Despachado",
+    "demora": "LATE"
+  }
+]
